@@ -26,7 +26,7 @@ reproductor solo sabe volar entre ellas.
 
 ## Stack
 
-Next.js 14 (App Router, export estático), TypeScript, Mapbox GL JS vía
+Next.js 16 (App Router, export estático), TypeScript, Mapbox GL JS vía
 `react-map-gl`, Zustand con `persist`, dnd-kit, Tailwind CSS 4 y Vitest.
 
 La dirección visual (una hoja de carta topográfica: papel blanco, tinta, azul

@@ -5,13 +5,6 @@ const nextConfig = {
   output: 'export',
   images: { unoptimized: true },
   transpilePackages: ['react-map-gl', 'mapbox-gl'],
-  webpack: (config) => {
-    config.resolve.fallback = {
-      ...config.resolve.fallback,
-      fs: false,
-    };
-    return config;
-  },
 };
 
 export default nextConfig;

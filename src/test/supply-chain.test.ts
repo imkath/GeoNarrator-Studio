@@ -9,9 +9,9 @@ describe('supply chain', () => {
     expect(read('.github/workflows/ci.yml')).toMatch(/^permissions:\n\s+contents: read$/m);
   });
 
-  it('ships the last patched release of Next 14', () => {
+  it('ships a patched release of Next 16', () => {
     const lock = JSON.parse(read('package-lock.json'));
-    const [major, minor, patch] = lock.packages['node_modules/next'].version.split('.').map(Number);
-    expect(major > 14 || (major === 14 && (minor > 2 || (minor === 2 && patch >= 35)))).toBe(true);
+    const [major, minor] = lock.packages['node_modules/next'].version.split('.').map(Number);
+    expect(major > 16 || (major === 16 && minor >= 5)).toBe(true);
   });
 });
