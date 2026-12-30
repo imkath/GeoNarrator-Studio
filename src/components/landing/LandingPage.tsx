@@ -42,7 +42,7 @@ const SCENES = [
           href="https://geoportal.cl/geoportal/catalog/35097/Ferias%20Libres"
           target="_blank"
           rel="noopener noreferrer"
-          className="text-water underline underline-offset-4 hover:text-water-strong"
+          className="text-water underline underline-offset-4 transition-colors duration-500 hover:text-water-strong"
         >
           Geoportal de Chile<span className="sr-only"> (se abre en una pestaña nueva)</span>
         </a>
@@ -157,15 +157,15 @@ export default function LandingPage() {
               className="min-h-[100svh] flex items-center py-16"
             >
               <div
-                className={`w-full max-w-[460px] bg-paper border rounded-[4px] p-6 sm:p-7 [text-shadow:none] transition-opacity duration-500 ${
-                  scene === i + 1 ? 'border-ink-3 opacity-100' : 'border-rule opacity-50'
+                className={`w-full max-w-[460px] bg-paper border rounded-[4px] p-6 sm:p-7 [text-shadow:none] transition-colors duration-500 ${
+                  scene === i + 1 ? 'border-ink-3' : 'scene-dim bg-paper/90 border-rule/50 [--ink:#7e8083]'
                 }`}
               >
-                <p className="font-mono text-[12px] text-ink-3 tabular">Escena {String(i + 1).padStart(2, '0')} / 04</p>
-                <h2 className="mt-2 text-[28px] sm:text-[32px] font-extrabold leading-[1.04] tracking-[-0.025em] text-balance">
+                <p className="font-mono text-[12px] text-ink-3 tabular transition-colors duration-500">Escena {String(i + 1).padStart(2, '0')} / 04</p>
+                <h2 className="mt-2 text-ink transition-colors duration-500 text-[28px] sm:text-[32px] font-extrabold leading-[1.04] tracking-[-0.025em] text-balance">
                   {s.title}
                 </h2>
-                <p className="mt-4 text-[16px] sm:text-[17px] leading-relaxed text-ink-2">{s.body}</p>
+                <p className="mt-4 text-[16px] sm:text-[17px] leading-relaxed text-ink-2 transition-colors duration-500">{s.body}</p>
               </div>
             </li>
           ))}
