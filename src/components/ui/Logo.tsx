@@ -29,7 +29,7 @@ export default function Logo({ compact = false }: { compact?: boolean }) {
     >
       <Mark className="w-6 h-6" />
       <span className={`items-baseline gap-1.5 ${compact ? 'hidden sm:flex' : 'flex'}`}>
-        <span className="text-[17px] font-extrabold tracking-[-0.02em] leading-none">GeoNarrator</span>
+        <span className="text-[17px] font-extrabold tracking-[-0.02em] leading-none">GeoNarrator</span>{' '}
         <span className="font-mono text-[11px] text-ink-3 leading-none">studio</span>
       </span>
     </Link>

@@ -42,6 +42,14 @@
   --radius-panel: 4px;
 }
 
+/* Inactive scene cards recede by colour, not opacity, so their text stays
+   above 4.5:1. The title colour is set by each card. */
+.scene-dim {
+  --ink-2: #80878d;
+  --ink-3: #7e858e;
+  --water: #628aad;
+}
+
 body {
   background: var(--paper);
   color: var(--ink);
