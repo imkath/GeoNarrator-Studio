@@ -132,6 +132,7 @@ export default function Header() {
       <input
         id={IMPORT_INPUT_ID}
         type="file"
+        aria-label="Importar un proyecto JSON"
         accept=".json,application/json"
         onChange={handleFileChange}
         className="sr-only"
